@@ -13,13 +13,13 @@
     "color": "rojo",
     "emoji": "🔴",
     "motivos": [
-      "«Fase 1 — Vitrina que vende» lleva 61 días de atraso",
+      "«Fase 1 — Vitrina que vende» lleva 62 días de atraso",
       "El PR #19 espera tu revisión hace más de 24 h"
     ],
     "alertas": [
       {
         "gravedad": "rojo",
-        "texto": "«Fase 1 — Vitrina que vende» lleva 61 días de atraso",
+        "texto": "«Fase 1 — Vitrina que vende» lleva 62 días de atraso",
         "accion": "Decide: achicar el alcance de la fase o reprogramar su fecha"
       },
       {
@@ -29,10 +29,10 @@
         "pr": 19
       }
     ],
-    "diasAtraso": 61,
+    "diasAtraso": 62,
     "pausa": false
   },
-  "actualizado": "2026-12-27T17:13:50.543Z",
+  "actualizado": "2026-12-28T21:17:29.973Z",
   "vencimientos": [
     {
       "secreto": "ANTHROPIC_API_KEY",
